@@ -1,0 +1,28 @@
+[
+  {
+    "id": "d7ab50ea-3a0c-4e9b-9c94-fcb2c41d2924",
+    "slug": "tarte-au-chocolat",
+    "title": "Tarte au chocolat",
+    "category": "Desserts",
+    "intro": "une pate préparer à l'avance avec son chocolat onctueux",
+    "prepTime": 15,
+    "cookTime": 30,
+    "servings": 3,
+    "difficulty": "Facile",
+    "ingredients": [
+      "farine 200 g",
+      "Oeuf 3",
+      "Eau 250 ml"
+    ],
+    "steps": [
+      "etape",
+      "par etape",
+      "step",
+      "by step"
+    ],
+    "tips": "four pour 15min max c'est le secret",
+    "image": null,
+    "createdAt": "2026-12-08T02:46:21.963Z",
+    "updatedAt": "2026-12-08T02:51:20.530Z"
+  }
+]

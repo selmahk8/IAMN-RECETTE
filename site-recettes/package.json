@@ -1,0 +1,9 @@
+{
+  "name": "site-recettes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site vitrine de recettes avec espace privé de publication",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

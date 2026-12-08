@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toutes les recettes — IAMN RECETTE</title>
+  <meta name="description" content="Toutes les recettes, classées par catégorie, avec temps de préparation et difficulté.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="main">
+    <section class="page-hero container">
+      <span class="eyebrow">Le carnet de recettes</span>
+      <h1>Toutes les recettes</h1>
+      <p class="lead">Filtrez par catégorie ou recherchez un ingrédient, un plat, une envie.</p>
+      <div class="filters" id="filters" role="group" aria-label="Catégories"></div>
+      <input class="search" id="search" type="search" placeholder="Rechercher une recette ou un ingrédient…" aria-label="Rechercher">
+    </section>
+    <section class="container" style="padding-bottom:3rem">
+      <div class="grid" id="list" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+  <script src="js/recettes.js"></script>
+</body>
+</html>

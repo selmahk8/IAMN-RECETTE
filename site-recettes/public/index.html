@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IAMN RECETTE  — Recettes de saison, gourmandes et accessibles</title>
+  <meta name="description" content="Des recettes testées, expliquées pas à pas, pour cuisiner avec plaisir au quotidien.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Cuisine de saison</span>
+          <h1>Des recettes qui<br><em>font vraiment</em> plaisir.</h1>
+          <p class="lead">Chaque recette est testée, chronométrée et expliquée pas à pas. Pour cuisiner avec confiance, du repas du quotidien au dîner qui impressionne.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/recettes">Découvrir les recettes</a>
+            <a class="btn btn-ghost" href="/a-propos">Mon histoire</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="frame" id="heroFrame"><div class="placeholder-art">Votre photo ici</div></div>
+          <div class="badge"><strong id="heroCount">—</strong>recettes publiées</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><b id="statRecipes">—</b><span>Recettes testées</span></div>
+        <div class="stat"><b>100&nbsp;%</b><span>Étapes détaillées</span></div>
+        <div class="stat"><b>Chaque semaine</b><span>Nouveautés</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Dernières publications</span><h2>Fraîchement ajoutées</h2></div>
+          <a class="btn btn-ghost btn-sm" href="/recettes">Voir toutes les recettes</a>
+        </div>
+        <div class="grid" id="latest" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta reveal">
+          <span class="eyebrow">Ne rien manquer</span>
+          <h2>Chaque nouvelle recette, directement chez vous.</h2>
+          <p>Suivez-moi sur les réseaux pour découvrir les coulisses et les nouveautés dès leur publication.</p>
+          <div class="hero-actions" style="justify-content:center">
+            <a class="btn btn-accent" id="ctaInsta" target="_blank" rel="noopener">Suivre sur Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

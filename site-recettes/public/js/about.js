@@ -1,0 +1,2 @@
+mountLayout('about');
+observeReveal();
